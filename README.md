@@ -21,7 +21,7 @@ The equation need not hold exactly. An error, or the stress tensor of other matt
 A second theorem gives the same lower bound for the outgoing energy on a fixed or slowly changing metric, without the Einstein equation. There the state enters only through the logarithm of its largest energy density.
 
 ## What is not shown
-- **Existence is assumed, not proved.** The paper does not show that the semiclassical equation has solutions, with a Hadamard state, that stay close to Schwarzschild for so long. The theorem is about such solutions if they exist.
+- **Existence is assumed, not proved.** The paper does not show that the semiclassical equation has solutions, with a Hadamard state, that stay close to Schwarzschild for so long. The theorem is about such solutions if they exist. (Exact solutions with a state that is fitted to the metric are known on slabs inside a Schwarzschild black hole, [quantavane-semiclassical-black-hole-interior](https://github.com/arhancanli/quantavane-semiclassical-black-hole-interior), and near a regular centre, [quantavane-semiclassical-collapse](https://github.com/arhancanli/quantavane-semiclassical-collapse); they do not cover the region that is needed here.)
 - Spherical symmetry and one free massless scalar field only. Light, spin one half, other couplings, interacting fields, gravitons and rotating holes are not treated.
 - It is about the mean value of the mass. The loss within one delay is far below one Planck mass.
 - Nothing is said about infinity: the mass is the mass inside r = ρM, and waves scattered back from outside count as falling in.
