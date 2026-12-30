@@ -1,6 +1,6 @@
 # Almost static black holes in semiclassical gravity lose mass at least at Hawking's rate if little falls in
 
-**Arhan Canli** (Quantavane). Preprint, version 1.1, 30 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1.1, 30 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 ## The question
 In semiclassical gravity the metric is classical, and quantum fields act on it through the mean value of their stress tensor. Hawking's calculation says that a black hole of mass M radiates with a power L_H = 7.44·10⁻⁵/M² (one massless scalar field, Planck units). Must the hole then lose mass at this rate, whatever state the quantum field is in, also if incoming waves are tuned to the outgoing ones, and with the back-reaction included?
@@ -22,7 +22,7 @@ A second theorem gives the same lower bound for the outgoing energy on a fixed o
 
 ## What is not shown
 - **Existence is proved only for windows of fixed length.** Version 1.1 shows (Section 12 of the paper): for each fixed length L, in units of M, and for all sufficiently large M there are exact solutions with a Hadamard state that satisfy all hypotheses, and if L is larger than a constant that does not depend on M, the theorem applies to them. The metric is chosen first and the state is fitted to it. They lose mass at Hawking's rate up to a relative error of order (ln M)/M². This says nothing about the state that a collapse produces; by the same method there are solutions in which the mass grows, because energy falls in. For windows whose length in units of M grows with M in a definite way, for a state that is given in advance and for uniqueness nothing is proved. There the theorem is about such solutions if they exist.
-- Spherical symmetry and one free massless scalar field only. Light, spin one half, other couplings, interacting fields, gravitons and rotating holes are not treated.
+- Spherical symmetry and one free massless scalar field only. Light is treated in a [later paper](https://github.com/arhancanli/quantavane-black-holes-lose-mass-by-light). Spin one half, other couplings, interacting fields, gravitons and rotating holes are not treated.
 - It is about the mean value of the mass. The loss within one delay is far below one Planck mass.
 - Nothing is said about infinity: the mass is the mass inside r = ρM, and waves scattered back from outside count as falling in.
 - There is no upper bound for the loss.
